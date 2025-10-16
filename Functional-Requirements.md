@@ -1,5 +1,3 @@
-Functional Requirements
-
 | **ID** | **Description** | **Priority** | **Source** | **Acceptance Criteria** |
 |--------|------------------|--------------|-------------|--------------------------|
 | F-01 | The system must allow login via OAuth 2.0 (Google). | High | Stakeholder request | User can log in using Google. |
