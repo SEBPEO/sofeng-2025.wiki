@@ -1,4 +1,4 @@
-## 6. Security & Privacy
+## Security & Privacy
 - Data encrypted using HTTPS and AES  
 - Role-based access control (doctor, patient, admin)  
 - Explicit consent for recording and data sharing  
