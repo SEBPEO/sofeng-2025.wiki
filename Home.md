@@ -67,6 +67,7 @@ It securely records doctor–patient conversations, generates **structured medic
 - [System Architecture](System-Architecture)  
 - [Security and Privacy](Security-and-Privacy)  
 - [Future Enhancements](Future-Enhancements)
+- [Meeting Hours](Meeting-Hours)  
 
 ---
 
