@@ -17,7 +17,7 @@ It securely records doctor–patient conversations, generates **structured medic
 |-------------|----------------------------------------------------------------------------------------------------------|
 | **Doctor**  | Records and transcribes sessions, manages notes, schedules, and shares data with patients or colleagues. 
 | **Patient** | Views summaries, doctor instructions, and manages appointments or communication.
-| **Administrators** | Check the website, security, data, manage doctors and users accounts
+| **Administrators** | Oversees the system, monitors security and data integrity, and manages user accounts (doctors and patients)
 
 ---
 
