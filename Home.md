@@ -35,7 +35,7 @@ It securely records doctor–patient conversations, generates **structured medic
 |         Layer             |                  Technology               |
 |---------------------------|-------------------------------------------|
 |      **Frontend**         |                    React                  |
-|      **Backend**          |              Node.js / Express            |
+|      **Backend**          |              Nest.js            |
 |      **Database**         |                  PostgreSQL               |
 |      **AI Engine**        |                  OpenAI API               |
 | **External Integrations** | Google OAuth, Google Calendar, Twilio/FCM |
