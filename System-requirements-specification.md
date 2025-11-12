@@ -376,4 +376,5 @@ Alternate Flows:
 - If invalid data is entered, system prompts for correction.
 
 ![Untitled(1)](https://github.com/user-attachments/assets/ec2e4ffa-962e-4f08-9114-c6d73444fd47)
+
 Use case diagram
