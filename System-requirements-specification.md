@@ -117,3 +117,169 @@ Postcondition: User is logged out and must authenticate again to access the syst
 
 Alternate Flows:
 - If logout fails due to network issues, system displays an error and allows retry.
+
+UC7: Select Patient
+
+Description: Doctor selects a patient to view their details and optionally access past visit history before starting a new session.
+
+Actors: Doctor
+
+Precondition: Doctor is logged in.
+
+Main Flow:
+1. Doctor searches or selects a patient from their list.
+2. System displays patient profile and visit history.
+3. Doctor decides whether to start a new visit or review past notes.
+
+Postcondition: Doctor has access to patient details and visit history.
+
+Alternate Flows:
+- If the patient does not exist in the system, doctor is prompted to add a new patient profile.
+
+**UC8: Review Past Notes**
+
+Description: Allows the doctor to view previously finalized notes from past patient visits.
+
+Actors: Doctor
+
+Precondition: Doctor is logged in and has access to at least one past visit.
+
+Main Flow:
+1. Doctor navigates to the patient's visit history.
+2. System displays a list of past visit notes with timestamps and summaries.
+3. Doctor selects a note to view details.
+4. System displays the full note, diagnosis, and action items.
+
+Postcondition: Doctor reviews past visit notes.
+
+Alternate Flows:
+- If no past notes exist, system displays a “No previous visits” message.
+
+UC8: Review Past Notes
+
+Description: Allows the doctor to view finalized notes, transcripts, and summaries from past visits.
+
+Actors: Doctor
+
+Precondition: Doctor has access to at least one past visit.
+
+Main Flow:
+1. Doctor opens patient’s visit history.
+2. System displays past visit records with timestamps and summaries.
+3. Doctor selects a specific visit to view its final note and transcript.
+
+Postcondition: Doctor has reviewed past visit information.
+
+Alternate Flows:
+- If no previous notes exist, the system displays “No previous visits found.”
+
+UC9: Start Visit
+
+Description: Creates a new visit record linked to a patient.
+
+Actors: Doctor
+
+Precondition: Doctor is logged in and has selected a patient.
+
+Main Flow:
+1. Doctor selects “Start Visit.”
+2. System creates a new visit record with a timestamp and patient ID.
+3. System prompts for recording consent.
+
+Postcondition: A new visit record is initialized and ready for recording.
+
+Alternate Flows:
+- If patient consent is missing, the visit cannot start and a warning is shown.
+
+UC10: Obtain Recording Consent
+
+Description: Collects and stores patient consent before any audio recording begins.
+
+Actors: Doctor, Patient
+
+Precondition: Visit record exists (UC9).
+
+Main Flow:
+1. System requests patient consent for recording.
+2. Patient grants or declines consent.
+3. System logs the consent status with timestamp.
+
+Postcondition: Consent status is recorded in the system.
+
+Alternate Flows:
+- If consent is declined, recording features remain disabled for this visit.
+
+UC11: Record Conversation
+
+Description: Enables the doctor to record, pause, and stop the conversation during a visit.
+
+Actors: Doctor
+
+Precondition: Patient consent for recording is granted (UC10).
+
+Main Flow:
+1. Doctor starts the recording.
+2. System records and saves audio in real time.
+3. Doctor can pause or stop the recording anytime.
+4. Upon stop, audio is stored and linked to the visit record.
+
+Postcondition: Audio file is saved and available for transcription.
+
+Alternate Flows:
+- If recording fails, the system displays an error and allows retry.
+
+UC12: Generate AI Draft Notes
+
+Description: Automatically generates draft notes (summary, diagnosis, action items) from recorded audio.
+
+Actors: System
+
+Precondition: Audio recording from UC11 is available.
+
+Main Flow:
+1. System performs speech-to-text transcription.
+2. AI processes the transcript to generate draft notes.
+3. Draft notes are displayed under the visit record for review.
+
+Postcondition: Draft notes are generated and visible to the doctor.
+
+Alternate Flows:
+- If AI generation fails, system notifies the doctor and allows retry later.
+
+UC13: Review and Approve Notes
+
+Description: Allows the doctor to review, edit, and finalize the AI-generated notes.
+
+Actors: Doctor
+
+Precondition: AI draft notes exist (UC12).
+
+Main Flow:
+1. Doctor reviews the draft summary, diagnosis, and action items.
+2. Doctor edits as needed.
+3. Doctor marks the notes as final.
+4. System locks and timestamps the approved version.
+
+Postcondition: Finalized visit notes are stored and ready for sharing.
+
+Alternate Flows:
+- If doctor cancels before approval, notes remain in draft state.
+
+UC14: Share Final Note
+
+Description: Allows the doctor to share the finalized note with the patient or another doctor.
+
+Actors: Doctor
+
+Precondition: Notes are finalized (UC13).
+
+Main Flow:
+1. Doctor selects “Share Note.”
+2. System displays sharing options (to patient or another doctor).
+3. Doctor confirms recipients and permissions.
+4. System sends notifications and logs the event.
+
+Postcondition: Final note is shared per the selected permissions.
+
+Alternate Flows:
+- If sharing fails due to connectivity issues, the system retries or shows an error.
