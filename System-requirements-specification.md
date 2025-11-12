@@ -118,7 +118,7 @@ Postcondition: User is logged out and must authenticate again to access the syst
 Alternate Flows:
 - If logout fails due to network issues, system displays an error and allows retry.
 
-UC7: Select Patient
+**UC7: Select Patient**
 
 Description: Doctor selects a patient to view their details and optionally access past visit history before starting a new session.
 
@@ -138,25 +138,6 @@ Alternate Flows:
 
 **UC8: Review Past Notes**
 
-Description: Allows the doctor to view previously finalized notes from past patient visits.
-
-Actors: Doctor
-
-Precondition: Doctor is logged in and has access to at least one past visit.
-
-Main Flow:
-1. Doctor navigates to the patient's visit history.
-2. System displays a list of past visit notes with timestamps and summaries.
-3. Doctor selects a note to view details.
-4. System displays the full note, diagnosis, and action items.
-
-Postcondition: Doctor reviews past visit notes.
-
-Alternate Flows:
-- If no past notes exist, system displays a “No previous visits” message.
-
-UC8: Review Past Notes
-
 Description: Allows the doctor to view finalized notes, transcripts, and summaries from past visits.
 
 Actors: Doctor
@@ -173,7 +154,7 @@ Postcondition: Doctor has reviewed past visit information.
 Alternate Flows:
 - If no previous notes exist, the system displays “No previous visits found.”
 
-UC9: Start Visit
+**UC9: Start Visit**
 
 Description: Creates a new visit record linked to a patient.
 
@@ -191,7 +172,7 @@ Postcondition: A new visit record is initialized and ready for recording.
 Alternate Flows:
 - If patient consent is missing, the visit cannot start and a warning is shown.
 
-UC10: Obtain Recording Consent
+**UC10: Obtain Recording Consent**
 
 Description: Collects and stores patient consent before any audio recording begins.
 
@@ -209,7 +190,7 @@ Postcondition: Consent status is recorded in the system.
 Alternate Flows:
 - If consent is declined, recording features remain disabled for this visit.
 
-UC11: Record Conversation
+**UC11: Record Conversation**
 
 Description: Enables the doctor to record, pause, and stop the conversation during a visit.
 
@@ -228,7 +209,7 @@ Postcondition: Audio file is saved and available for transcription.
 Alternate Flows:
 - If recording fails, the system displays an error and allows retry.
 
-UC12: Generate AI Draft Notes
+**UC12: Generate AI Draft Notes**
 
 Description: Automatically generates draft notes (summary, diagnosis, action items) from recorded audio.
 
@@ -246,7 +227,7 @@ Postcondition: Draft notes are generated and visible to the doctor.
 Alternate Flows:
 - If AI generation fails, system notifies the doctor and allows retry later.
 
-UC13: Review and Approve Notes
+**UC13: Review and Approve Notes**
 
 Description: Allows the doctor to review, edit, and finalize the AI-generated notes.
 
@@ -265,7 +246,7 @@ Postcondition: Finalized visit notes are stored and ready for sharing.
 Alternate Flows:
 - If doctor cancels before approval, notes remain in draft state.
 
-UC14: Share Final Note
+**UC14: Share Final Note**
 
 Description: Allows the doctor to share the finalized note with the patient or another doctor.
 
