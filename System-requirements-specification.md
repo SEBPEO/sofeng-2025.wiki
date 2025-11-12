@@ -79,3 +79,41 @@ Postcondition: User can see all current profile information.
 
 Alternate Flows:
 - If profile data is incomplete, the system highlights missing sections.
+
+**UC5: Edit Profile**
+
+Description: Allows the user to update personal information, such as name, contact info, or basic profile details.
+
+Actors: User
+
+Precondition: User is logged in.
+
+Main Flow:
+1. User opens the profile editing interface.
+2. User modifies available fields.
+3. System validates changes.
+4. System saves updated information.
+
+Postcondition: Profile information is updated and visible in the profile page.
+
+Alternate Flows:
+- If invalid data is entered , system displays a validation error.
+
+
+**UC6: Logout**
+
+Description: Allows the user to securely end their session.
+
+Actors: User
+
+Precondition: User is logged in.
+
+Main Flow:
+1. User selects the “Logout” option.
+2. System terminates the session.
+3. User is redirected to the login page.
+
+Postcondition: User is logged out and must authenticate again to access the system.
+
+Alternate Flows:
+- If logout fails due to network issues, system displays an error and allows retry.
