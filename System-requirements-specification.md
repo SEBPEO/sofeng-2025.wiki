@@ -264,3 +264,113 @@ Postcondition: Final note is shared per the selected permissions.
 
 Alternate Flows:
 - If sharing fails due to connectivity issues, the system retries or shows an error.
+
+**UC14: Chat with Doctor**
+
+Description: Allows the patient to communicate with their doctor through messages and attachments.
+
+Actors: Patient, Doctor
+
+Precondition: Patient has an active account and has at least one doctor connection.
+
+Main Flow:
+1. Patient opens chat with doctor.
+2. Patient sends messages or attachments.
+3. System delivers messages in real-time.
+4. Doctor receives messages and can reply.
+
+Postcondition: Messages are sent, received, and stored in the system.
+
+Alternate Flows:
+- If message delivery fails, system notifies the patient and allows retry.
+
+**UC15: View and Track Action Items**
+
+Description: Patient views and marks medication, tests, or referrals listed in approved visit notes.
+
+Actors: Patient
+
+Precondition: Patient has at least one approved visit note.
+
+Main Flow:
+1. Patient navigates to action items section in a note.
+2. System displays action items.
+3. Patient marks items as completed or pending.
+
+Postcondition: Patient tracks their action items progress.
+
+Alternate Flows:
+- If no action items exist, system displays a message indicating none are assigned.
+
+**UC16: View Scheduled Appointments**
+
+Description: Patient views, manages, and synchronizes upcoming appointments.
+
+Actors: Patient
+
+Precondition: Patient has at least one scheduled appointment.
+
+Main Flow:
+1. Patient opens appointments page.
+2. System displays all upcoming visits.
+3. Patient may reschedule or cancel appointments if allowed.
+4. System syncs changes with connected Google Calendar.
+
+Postcondition: Patient sees updated appointments and calendar synchronization is maintained.
+
+Alternate Flows:
+- If rescheduling fails, system notifies patient.
+
+**UC17: Receive Notifications**
+
+Description: Patient receives reminders, new notes, and chat notifications.
+
+Actors: Patient, System
+
+Precondition: Patient has opted-in for notifications.
+
+Main Flow:
+1. System detects new messages, notes, or reminders.
+2. System delivers notifications via email, push, or in-app alerts.
+3. Patient views notifications.
+
+Postcondition: Patient is informed about relevant updates.
+
+Alternate Flows:
+- If notifications are disabled, system suppresses delivery.
+
+**UC18: Manage Privacy Controls**
+
+Description: Patient manages sharing permissions and requests data export or deletion.
+
+Actors: Patient
+
+Precondition: Patient is logged in.
+
+Main Flow:
+1. Patient opens privacy settings.
+2. Patient sets sharing permissions or requests account/data deletion.
+3. System processes the request per GDPR or policy.
+
+Postcondition: Patient’s privacy settings are updated, or data export/deletion is completed.
+
+Alternate Flows:
+- If the request fails, system notifies patient and suggests retry.
+
+**UC19: Manage Profile & Medical History**
+
+Description: Patient edits personal information and reviews medical history.
+
+Actors: Patient
+
+Precondition: Patient is logged in.
+
+Main Flow:
+1. Patient opens profile/medical history page.
+2. Patient updates demographic or medical info.
+3. System saves changes and maintains a chronological record of visits.
+
+Postcondition: Patient’s profile and medical history are updated and visible.
+
+Alternate Flows:
+- If invalid data is entered, system prompts for correction.
