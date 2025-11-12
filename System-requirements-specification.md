@@ -1,2 +1,1 @@
-# Use Case Diagrams
-## User Use Cases
+## Use Case Diagrams
