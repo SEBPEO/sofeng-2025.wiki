@@ -265,7 +265,7 @@ Postcondition: Final note is shared per the selected permissions.
 Alternate Flows:
 - If sharing fails due to connectivity issues, the system retries or shows an error.
 
-**UC14: Chat with Doctor**
+**UC15: Chat with Doctor**
 
 Description: Allows the patient to communicate with their doctor through messages and attachments.
 
@@ -284,7 +284,7 @@ Postcondition: Messages are sent, received, and stored in the system.
 Alternate Flows:
 - If message delivery fails, system notifies the patient and allows retry.
 
-**UC15: View and Track Action Items**
+**UC16: View and Track Action Items**
 
 Description: Patient views and marks medication, tests, or referrals listed in approved visit notes.
 
@@ -302,7 +302,7 @@ Postcondition: Patient tracks their action items progress.
 Alternate Flows:
 - If no action items exist, system displays a message indicating none are assigned.
 
-**UC16: View Scheduled Appointments**
+**UC17: View Scheduled Appointments**
 
 Description: Patient views, manages, and synchronizes upcoming appointments.
 
@@ -321,7 +321,7 @@ Postcondition: Patient sees updated appointments and calendar synchronization is
 Alternate Flows:
 - If rescheduling fails, system notifies patient.
 
-**UC17: Receive Notifications**
+**UC18: Receive Notifications**
 
 Description: Patient receives reminders, new notes, and chat notifications.
 
@@ -339,7 +339,7 @@ Postcondition: Patient is informed about relevant updates.
 Alternate Flows:
 - If notifications are disabled, system suppresses delivery.
 
-**UC18: Manage Privacy Controls**
+**UC19: Manage Privacy Controls**
 
 Description: Patient manages sharing permissions and requests data export or deletion.
 
@@ -357,7 +357,7 @@ Postcondition: Patient’s privacy settings are updated, or data export/deletion
 Alternate Flows:
 - If the request fails, system notifies patient and suggests retry.
 
-**UC19: Manage Profile & Medical History**
+**UC20: Manage Profile & Medical History**
 
 Description: Patient edits personal information and reviews medical history.
 
