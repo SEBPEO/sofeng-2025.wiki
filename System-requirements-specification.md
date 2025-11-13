@@ -1,4 +1,4 @@
-## Use Case Diagrams
+## Use Case Diagram
 **User use cases**
 
 **UC1: OAuth Login / Registration**
