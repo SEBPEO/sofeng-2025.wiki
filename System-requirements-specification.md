@@ -379,4 +379,5 @@ Alternate Flows:
 
 Use case diagram
 
-## Sequence Diagrams
+## Sequence Diagram
+## Class Diagram
