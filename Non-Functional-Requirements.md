@@ -11,7 +11,7 @@
 | NF-09 | The system should provide secure login via OAuth and maintain session security. | High | OAuth login works reliably and sessions expire after inactivity. |
 
 
-Categories of non functional requirements
+Categories of non functional requirements:
 - availability: NF-01,NF-02
 - scalability: NF-03
 - durability: NF-04
