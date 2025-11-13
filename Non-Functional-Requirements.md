@@ -1,8 +1,9 @@
 | **ID** | **Description** | **Priority** | **Acceptance Criteria** |
 |--------|------------------|--------------|--------------------------|
-| NF-01 | The system must comply with GDPR and HIPAA-like standards. | High | All personal data is stored encrypted and user consent is required. |
-| NF-02 | All communication must use HTTPS encryption. | High | No unencrypted data is transmitted. |
-| NF-03 | The system should provide an uptime of at least 99%. | Medium | Monitored server health. |
-| NF-04 | The platform should be responsive on desktop and mobile. | Medium | Layout adapts to screen size. |
-| NF-05 | Transcription accuracy ≥ 90% for supported languages. | Medium | Tests confirm expected accuracy. |
+| NF-01 | The system should provide an uptime of at least 99%. | Medium | Monitored server health. |
+| NF-02 | Notifications should be delivered within 10 seconds. | Low | Verified during testing. |
+| NF-03 | The platform should handle growth in the number of users without performance degradation. | Medium | Load tests with peak concurrent users show response times ≤ 2 seconds for core actions (login, view notes, chat). |
+| NF-04 | All user data, visit notes, and recordings must be reliably stored and retrievable. | High | Data persists across server restarts and backup restorations. |
+| NF-05 | The system must continue functioning even if one component fails (e.g. notification service) | Medium | Simulated failures of individual services do not crash the platform. |
+| NF-06 | Notifications should be delivered within 10 seconds. | Low | Verified during testing. |
 | NF-06 | Notifications should be delivered within 10 seconds. | Low | Verified during testing. |
