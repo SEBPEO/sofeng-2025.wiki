@@ -51,6 +51,7 @@ It securely records doctor–patient conversations, generates **structured medic
 | [**System Architecture**](System-Architecture)                 | Explains the structure and technology stack. 
 | [**Security & Privacy**](Security-and-Privacy)                 | Describes compliance, encryption, and access control. 
 | [**Future Enhancements**](Future-Enhancements)                 | Planned improvements and new ideas. 
+| [**System Architecture Specification**](System-Architecture-Specification)                 | Contains UML diagrams outlining system structure and component interactions.
 
 ---
 
