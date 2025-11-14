@@ -25,7 +25,7 @@ Alternate Flows:
 
 **UC2: Select Role**
 
-Description: Allows the user to select a role on first login: Doctor or Patient.
+Description: Allows the user to select a role on registration: Doctor or Patient.
 
 Actors: User
 
