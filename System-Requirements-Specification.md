@@ -380,6 +380,8 @@ Alternate Flows:
 Use case diagram
 
 ## Sequence Diagram
+![SequenceDiagram](https://github.com/user-attachments/assets/45ea0f47-f2f0-44ef-9724-4d2c8b676f7f)
+
 ## Class Diagram
 Our class diagram models the medical workflow: users log in as doctors, patients, or admins. Doctors create sessions with patients. Each session produces a transcript using AI, and from that transcript the doctor generates structured medical notes. Notes may include attachments and can be shared securely. Appointments connect doctors and patients with Google Calendar. Audit logs ensure legal compliance. This domain model supports all core features of our system.
 
