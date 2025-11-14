@@ -383,4 +383,4 @@ Use case diagram
 ## Class Diagram
 Our class diagram models the medical workflow: users log in as doctors, patients, or admins. Doctors create sessions with patients. Each session produces a transcript using AI, and from that transcript the doctor generates structured medical notes. Notes may include attachments and can be shared securely. Appointments connect doctors and patients with Google Calendar. Audit logs ensure legal compliance. This domain model supports all core features of our system.
 
-<img width="1750" height="1186" alt="image" src="https://github.com/user-attachments/assets/ffd3656d-8b57-42c5-97e4-db88f33412e1" />
+<img width="1750" height="1186" alt="ClassDiagram" src="https://github.com/user-attachments/assets/a4eac43d-6c55-4368-a57f-8a55d7673466" />
