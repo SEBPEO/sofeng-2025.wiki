@@ -7,7 +7,7 @@
 
 ## App Name: \<Medical AI Notetaker\>
 
-### Team: SGxx.x (\<SEBPEO\>)
+### Team: SG01.1 (\<SEBPEO\>)
 
 ### Instructor: Saša Kendjel 
 ### Demonstrator: Roko Markov  
