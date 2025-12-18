@@ -1,0 +1,23 @@
+# Software Engineering (2024/2025)
+
+## University of Zagreb  
+## Faculty of Electrical Engineering and Computing
+
+---
+
+## App Name: \<Medical AI Notetaker\>
+
+### Team: SGxx.x (\<SEBPEO\>)
+
+### Instructor: Saša Kendjel 
+### Demonstrator: Roko Markov  
+
+---
+
+### Team Members:
+- [Ernest Toth]\(mailto:ernest.toth@fer.unizg.hr)  
+- [Kostiantyn Bodnar]\(mailto:kostiantyn.bodnar@fer.unizg.hr)  
+- [Luka Nikolić]\(mailto:luka.nikolic@fer.unizg.hr)  
+- [Maksym Melnyk]\(mailto:maksym.melnyk@fer.unizg.hr)  
+- [Mykola Tubolev]\(mailto:mykola.tubolev@fer.unizg.hr)  
+- [Oleksandra Piankova]\(mailto:oleksandra.piankova@fer.unizg.hr)  
