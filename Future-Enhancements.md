@@ -1,3 +1,0 @@
-- Add video consultations  
-- Multi-language support for transcription  
-- Advanced AI model for diagnosis suggestions  
