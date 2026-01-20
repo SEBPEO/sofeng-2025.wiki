@@ -1,36 +1,36 @@
 | Rev. | Description of Change / Addition | Authors | Date |
 |------|---------------------------------|---------|------|
-|0.0.1|Template Created|Luka Nikolić|30.10.2025.| 
-|0.0.2|||| 
-|0.0.3|||| 
-|0.0.4|||| 
-|0.0.5|||| 
-|0.0.6|||| 
-|0.0.7|||| 
-|0.0.8|||| 
-|0.0.9|||| 
-|0.0.10|||| 
-|0.0.11|||| 
-|0.0.12|||| 
-|0.0.13|||| 
-|0.0.14|||| 
-|0.0.15|||| 
-|0.0.16|||| 
-|0.0.17|||| 
-|0.0.18|||| 
-|0.0.19|||| 
-|0.0.20|||| 
-|0.0.21|||| 
-|0.0.22|||| 
-|0.0.23|||| 
-|0.0.24|||| 
-|0.0.25|||| 
-|0.0.26|||| 
-|0.0.27|||| 
-|0.0.28|||| 
-|0.0.29|||| 
-|0.0.30|||| 
-|0.0.31|||| 
+|0.0.1|Template Created|Luka Nikolić and Oleksandra Piankova|17.10.2025.| 
+|0.0.2|Added description of project|Oleksandra Piankova|17.10.2025.| 
+|0.0.3|README|Oleksandra Piankova|17.10.2025.| 
+|0.0.4|Added team members|Luka Nikolić|18.10.2025.| 
+|0.0.5|Added meeting log|Ernest Toth|19.10.2025.| 
+|0.0.6|Added functional requirements|Luka Nikolić and Oleksandra Piankova|20.10.2025.| 
+|0.0.7|Added non-functional requirements|Oleksandra Piankova|20.10.2025.| 
+|0.0.8|Stakeholders added|Luka Nikolić|23.10.2025| 
+|0.0.9|Use cases added|Luka Nikolić|24.10.2025.| 
+|0.0.10|Actors and use case diagrams|Luka Nikolić|24.10.2025| 
+|0.0.11|ER model|Oleksandra Piankova|27.10.2025| 
+|0.0.12|Class Diagram|Oleksandra Piankova|28.10.2025| 
+|0.0.13|Sequence Diagrams|Mykola Tubolev and Maksym Melyk|1.11.2025.| 
+|0.0.14|Updated Meeting Log|Ernest Toth|2.11.2025| 
+|0.0.15|Initial system architecture page|Luka Nikolić|3.11.2025.| 
+|0.0.16|Added application organization|Luka Nikolić|5.11.2025| 
+|0.0.17|Wiki template change|18.12.2025|Luka Nikolić| 
+|0.0.18|Installation and configuration page|Mykola Tubolev|3.1.2026| 
+|0.0.19|System architecture page|Ernest Toth|5.1.2026.| 
+|0.0.20|Database described|Ernest Toth|5.1.2026.| 
+|0.0.21|Class diagram redone|Luka Nikolić|6.1.2026.| 
+|0.0.22|Fixed analysis of requirements|Luka Nikolić|7.1.2026.| 
+|0.0.23|New sequence diagrams added|Luka Nikolić|13.1.2026.| 
+|0.0.24|State diagram|Luka Nikolić|13.1.2026| 
+|0.0.25|Activity diagram|Luka Nikolić|13.1.2026| 
+|0.0.26|Component and deployment page|Luka Nikolić|14.1.2026.| 
+|0.0.27|Component diagram|Luka Nikolić|15.1.2026.| 
+|0.0.28|Deployment diagram|Luka Nikolić|15.1.2026.| 
+|0.0.29|Updated meeting log|Ernest Toth|16.1.2026.| 
+|0.0.30|Technologies and tools used|Ernest Toth|16.1.2026.| 
+|0.0.31|Home page edited|18.1.2026|Luka Nikolić| 
 |0.0.32|||| 
 |0.0.33|||| 
 |0.0.34|||| 
