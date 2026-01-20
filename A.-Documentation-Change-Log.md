@@ -22,7 +22,7 @@
 |0.0.20|Database described|Ernest Toth|5.1.2026.| 
 |0.0.21|Class diagram redone|Luka Nikolić|6.1.2026.| 
 |0.0.22|Fixed analysis of requirements|Luka Nikolić|7.1.2026.| 
-|0.0.23|New sequence diagrams added|Luka Nikolić|13.1.2026.| 
+|0.0.23|New sequence diagrams added|Luka Nikolić and Ernest Toth|13.1.2026.| 
 |0.0.24|State diagram|Luka Nikolić|13.1.2026| 
 |0.0.25|Activity diagram|Luka Nikolić|13.1.2026| 
 |0.0.26|Component and deployment page|Luka Nikolić|14.1.2026.| 
@@ -30,7 +30,7 @@
 |0.0.28|Deployment diagram|Luka Nikolić|15.1.2026.| 
 |0.0.29|Updated meeting log|Ernest Toth|16.1.2026.| 
 |0.0.30|Technologies and tools used|Ernest Toth|16.1.2026.| 
-|0.0.31|Home page edited|18.1.2026|Luka Nikolić| 
+|0.0.31|Home page edited|Luka Nikolić|18.1.2026| 
 |0.0.32|||| 
 |0.0.33|||| 
 |0.0.34|||| 
