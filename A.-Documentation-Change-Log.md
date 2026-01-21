@@ -30,9 +30,9 @@
 |0.0.28|Deployment diagram|Luka Nikolić|15.1.2026.| 
 |0.0.29|Updated meeting log|Ernest Toth|16.1.2026.| 
 |0.0.30|Technologies and tools used|Ernest Toth|16.1.2026.| 
-|0.0.31|Home page edited|Luka Nikolić|18.1.2026| 
-|0.0.32|||| 
-|0.0.33|||| 
+|0.0.31|Home page edited|Luka Nikolić|18.1.2026.| 
+|0.0.32|Added overview of group activities|Ernest Toth|20.1.2026.| 
+|0.0.33|Added references|Luka Nikolić|21.1.2026.| 
 |0.0.34|||| 
 |0.0.35|||| 
 |0.0.36|||| 
