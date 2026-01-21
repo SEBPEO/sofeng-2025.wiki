@@ -16,7 +16,7 @@
 
 ### Team Members:
 - [Ernest Toth]\(mailto:ernest.toth@fer.unizg.hr)  
-- [Kostiantyn Bodnar]\(mailto:kostiantyn.bodnar@fer.unizg.hr)  
+- [Kostiantyn Bodnar]\(mailto:kostiyantyn.bodnar@fer.unizg.hr)  
 - [Luka Nikolić]\(mailto:luka.nikolic@fer.unizg.hr)  
 - [Maksym Melnyk]\(mailto:maksym.melnyk@fer.unizg.hr)  
 - [Mykola Tubolev]\(mailto:mykola.tubolev@fer.unizg.hr)  
