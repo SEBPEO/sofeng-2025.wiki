@@ -38,3 +38,9 @@
 |0.36|Conclusion page|Luka Nikolić|23.1.2026| 
 |1.0|Final version|Luka Nikoić and Ernest Toth|23.1.2026| 
 
+---
+
+**Document Version:** 1.0  
+**Last Updated:** January 23, 2026  
+**Authors:** SEBPEO Team (FER 2025/2026)
+
