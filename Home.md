@@ -21,3 +21,9 @@
 - [Maksym Melnyk]\(mailto:maksym.melnyk@fer.unizg.hr)  
 - [Mykola Tubolev]\(mailto:mykola.tubolev@fer.unizg.hr)  
 - [Oleksandra Piankova]\(mailto:oleksandra.piankova@fer.unizg.hr)  
+
+---
+
+**Document Version:** 1.0  
+**Last Updated:** January 23, 2026  
+**Authors:** SEBPEO Team (FER 2025/2026)
