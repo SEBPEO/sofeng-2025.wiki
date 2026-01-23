@@ -29,3 +29,9 @@
    * https://render.com/
    * https://vercel.com/
    * https://www.docker.com/
+
+---
+
+**Document Version:** 1.0  
+**Last Updated:** January 23, 2026  
+**Authors:** SEBPEO Team (FER 2025/2026)
