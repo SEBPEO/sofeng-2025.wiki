@@ -202,3 +202,9 @@ These diagrams for our project were be downloaded from the GitHub page, under th
   - There were no delays in development of the project. In fact, the first few weeks were spent on increasing group cohesion, and after that many contributions were made ahead of schedule. Thus, overall, the largest issue was actually communication, but it was eventually fixed.
 * Solutions:
   - After enough time talking and having a common goal, we figured out what the best way for us to communicate is. There is no universal or deep philosophical lesson here, it's just talking for long enough about how to achieve a common goal. 
+
+---
+
+**Document Version:** 1.0  
+**Last Updated:** January 23, 2026  
+**Authors:** SEBPEO Team (FER 2025/2026)
